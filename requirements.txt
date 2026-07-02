@@ -1,0 +1,3 @@
+# Shopify CRO Agent — only one runtime dependency.
+# Everything else (HTML parsing, JSON, dates, .env loading) uses the stdlib.
+requests>=2.31.0
